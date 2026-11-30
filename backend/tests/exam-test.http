@@ -1,0 +1,16 @@
+### Create Exam
+POST http://localhost:5001/api/exams
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhOTU0M2M4MjQ0OTU0YWU0OWNlZGZjOCIsImVtYWlsIjoiYWRtaW5AZW1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4ODM1Mzg4NSwiZXhwIjoxNzg4NDQwMjg1fQ.Q1f0uqkCugnvHoDOuC6QAbRJAP1B_aohwCz0EylTSvU
+
+{
+  "title": "Data Structures Final Exam",
+  "subject": "Data Structures",
+  "description": "Final examination for Data Structures",
+  "duration": 60,
+  "totalMarks": 100
+}
+
+### Publish Exam
+PATCH http://localhost:5001/api/exams/6a981fd068b3462a0180135e/publish
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhOTU0M2M4MjQ0OTU0YWU0OWNlZGZjOCIsImVtYWlsIjoiYWRtaW5AZW1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4ODM1NjcwOCwiZXhwIjoxNzg4NDQzMTA4fQ.oeyZqcxERfxL8KtVxk55QFF0jsmj9x13aEXqNuFBk5Q

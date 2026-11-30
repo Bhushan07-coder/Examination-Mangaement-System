@@ -1,0 +1,16 @@
+export const DEPARTMENTS = [
+  "CSE",
+  "CSE-AI",
+  "IT",
+  "ECE",
+  "Electrical Engineering",
+  "Mechanical Engineering",
+  "Civil Engineering",
+  "BCA",
+  "MCA",
+  "BBA",
+  "MBA",
+  "Zoology",
+  "Biology",
+  "Other",
+] as const;

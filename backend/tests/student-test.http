@@ -1,0 +1,44 @@
+### Step 1 - Create Student
+
+POST http://localhost:5001/api/login
+Content-Type: application/json
+
+{
+  "email": "student@ems.com",
+  "password": "Student@12345"
+}
+
+### Step 2 - Student Login
+
+POST http://localhost:5001/api/login
+Content-Type: application/json
+
+{
+  "email": "student@ems.com",
+  "password": "Student@12345"
+}
+### Step 3 - Get Student Exams
+
+GET http://localhost:5001/api/student/exams
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhOTViMmQ4ZDQyMWE1MDc3M2E3MGRkNyIsImVtYWlsIjoic3R1ZGVudEBlbXMuY29tIiwicm9sZSI6InN0dWRlbnQiLCJpYXQiOjE3ODgzNTU3NTAsImV4cCI6MTc4ODQ0MjE1MH0.1vdCEbMo-SHJ34IvB-wj6ZqQJozlzloUzFatlshcpYc
+
+### Get Published Exams
+
+GET http://localhost:5001/api/student/exams
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhOTViMmQ4ZDQyMWE1MDc3M2E3MGRkNyIsImVtYWlsIjoic3R1ZGVudEBlbXMuY29tIiwicm9sZSI6InN0dWRlbnQiLCJpYXQiOjE3ODgzNTU3NTAsImV4cCI6MTc4ODQ0MjE1MH0.1vdCEbMo-SHJ34IvB-wj6ZqQJozlzloUzFatlshcpYc
+
+
+### Step 4 - Submit Exam
+
+POST http://localhost:5001/api/student/exams/6a981fd068b3462a0180135e/submit
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhOTViMmQ4ZDQyMWE1MDc3M2E3MGRkNyIsImVtYWlsIjoic3R1ZGVudEBlbXMuY29tIiwicm9sZSI6InN0dWRlbnQiLCJpYXQiOjE3ODgzNTU3NTAsImV4cCI6MTc4ODQ0MjE1MH0.1vdCEbMo-SHJ34IvB-wj6ZqQJozlzloUzFatlshcpYc
+
+{
+  "answers": [
+    {
+      "questionId": "YOUR_QUESTION_ID",
+      "answer": "Queue"
+    }
+  ]
+}

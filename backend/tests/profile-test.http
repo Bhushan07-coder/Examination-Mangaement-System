@@ -1,0 +1,4 @@
+### Protected Profile Test
+
+GET http://localhost:3000/api/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhODgxYjM1NzgwODhlODIxYTU3MWFkNSIsImVtYWlsIjoiYWRtaW5AZW1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4NzMwNzAzNywiZXhwIjoxNzg3MzkzNDM3fQ.TRB6aVZ3vYqOdYAyt_E4l97rygi7JV3Iqmqg4kz11tI

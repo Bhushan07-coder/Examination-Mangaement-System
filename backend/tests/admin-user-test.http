@@ -1,0 +1,12 @@
+### Create New Teacher
+
+POST http://localhost:3000/api/admin/users
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhODgxYjM1NzgwODhlODIxYTU3MWFkNSIsImVtYWlsIjoiYWRtaW5AZW1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4NzMwODk0OCwiZXhwIjoxNzg3Mzk1MzQ4fQ.HShwovjQSnp3hYN9IKKRSQIXb3_EJZ9Qk1BEdZ9ynH8
+
+{
+  "name": "Bhushan Test Teacher",
+  "email": "bhushan.teacher.2026@ems.com",
+  "password": "Teacher@12345",
+  "role": "teacher"
+}

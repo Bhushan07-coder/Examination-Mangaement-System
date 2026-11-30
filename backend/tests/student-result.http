@@ -1,0 +1,4 @@
+### Get Student Result
+
+GET http://localhost:3000/api/student/results/6a88325e1164e9a1c8661afc
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhODgzYTEyOTI5ZmMwYjEyNWEzOWI3ZSIsImVtYWlsIjoic3R1ZGVudEBlbXMuY29tIiwicm9sZSI6InN0dWRlbnQiLCJpYXQiOjE3ODczMTYwMjMsImV4cCI6MTc4NzQwMjQyM30.S0zpZFOArpV7FLHl_4-67jkEdpVx1rm0qOsuC16RJ5U

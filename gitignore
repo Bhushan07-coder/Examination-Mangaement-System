@@ -1,0 +1,20 @@
+cat > frontend/.gitignore << 'EOF'
+node_modules
+.next
+out
+.env*
+.DS_Store
+*.log
+EOF
+
+cat > backend/.gitignore << 'EOF'
+node_modules
+.env
+uploads/*
+!uploads/.gitkeep
+.DS_Store
+*.log
+EOF
+
+echo ".DS_Store" > .gitignore
+touch backend/uploads/.gitkeep

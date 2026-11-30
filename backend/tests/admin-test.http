@@ -1,0 +1,21 @@
+### Admin Login
+
+POST http://localhost:5001/api/login
+Content-Type: application/json
+
+{
+  "email": "admin@ems.com",
+  "password": "Admin@12345"
+}
+
+
+### Admin Dashboard Test
+
+GET http://localhost:5001/api/admin/dashboard
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhOTU0M2M4MjQ0OTU0YWU0OWNlZGZjOCIsImVtYWlsIjoiYWRtaW5AZW1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4ODM1NDM3MSwiZXhwIjoxNzg4NDQwNzcxfQ.omeFgNx0O4Xa0kShGZJs_0C0e896zhsFVRh7Q4OPaec
+
+
+### Publish Exam
+
+PATCH http://localhost:5001/api/exams/6a88325e1164e9a1c8661afc/publish
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhOTU0M2M4MjQ0OTU0YWU0OWNlZGZjOCIsImVtYWlsIjoiYWRtaW5AZW1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4ODM1NDk5NCwiZXhwIjoxNzg4NDQxMzk0fQ.KOeR7snhut1B04bl_aIEQpc2ppvyOZHCJp8C_YE12dQ

@@ -1,0 +1,74 @@
+### Add Question 1
+
+POST http://localhost:5001/api/exams/6a981fd068b3462a0180135e/questions
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhOTU0M2M4MjQ0OTU0YWU0OWNlZGZjOCIsImVtYWlsIjoiYWRtaW5AZW1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4ODM1NDY4NywiZXhwIjoxNzg4NDQxMDg3fQ.vHFMDX1JsEuVAsdpOrybSDktH7wTp4EmQU4Xp6lfgIM
+
+{
+  "questionText": "Which data structure follows FIFO?",
+  "options": [
+    "Stack",
+    "Queue",
+    "Tree",
+    "Graph"
+  ],
+  "correctAnswer": "Queue",
+  "marks": 5
+}
+
+
+### Add Question 2
+
+POST http://localhost:5001/api/exams/6a981fd068b3462a0180135e/questions
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhOTU0M2M4MjQ0OTU0YWU0OWNlZGZjOCIsImVtYWlsIjoiYWRtaW5AZW1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4ODM1NDY4NywiZXhwIjoxNzg4NDQxMDg3fQ.vHFMDX1JsEuVAsdpOrybSDktH7wTp4EmQU4Xp6lfgIM
+
+{
+  "questionText": "Which data structure follows LIFO?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Graph",
+    "Array"
+  ],
+  "correctAnswer": "Stack",
+  "marks": 5
+}
+
+
+### Add Question 3
+
+POST http://localhost:5001/api/exams/6a981fd068b3462a0180135e/questions
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhOTU0M2M4MjQ0OTU0YWU0OWNlZGZjOCIsImVtYWlsIjoiYWRtaW5AZW1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4ODM1NDY4NywiZXhwIjoxNzg4NDQxMDg3fQ.vHFMDX1JsEuVAsdpOrybSDktH7wTp4EmQU4Xp6lfgIM
+
+{
+  "questionText": "What is the time complexity of binary search in a sorted array?",
+  "options": [
+    "O(n)",
+    "O(n²)",
+    "O(log n)",
+    "O(1)"
+  ],
+  "correctAnswer": "O(log n)",
+  "marks": 5
+}
+
+
+### Add Question 4
+
+POST http://localhost:5001/api/exams/6a981fd068b3462a0180135e/questions
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhOTU0M2M4MjQ0OTU0YWU0OWNlZGZjOCIsImVtYWlsIjoiYWRtaW5AZW1zLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4ODM1NDY4NywiZXhwIjoxNzg4NDQxMDg3fQ.vHFMDX1JsEuVAsdpOrybSDktH7wTp4EmQU4Xp6lfgIM
+
+{
+  "questionText": "Which traversal of a Binary Search Tree visits elements in sorted order?",
+  "options": [
+    "Preorder",
+    "Postorder",
+    "Level Order",
+    "Inorder"
+  ],
+  "correctAnswer": "Inorder",
+  "marks": 5
+}
